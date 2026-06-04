@@ -1,0 +1,4 @@
+flask
+requests
+google-search-results
+gunicorn
